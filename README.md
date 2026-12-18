@@ -93,6 +93,7 @@ You can get more information by reading the [Stereolabs online documentation](ht
 - [StartSvoRec](https://github.com/stereolabs/zed-ros2-interfaces/blob/master/srv/StartSvoRec.srv)
 - [SetSvoFrame.srv](https://github.com/stereolabs/zed-ros2-interfaces/blob/master/srv/SetSvoFrame.srv)
 - [SaveAreaMemory.srv](https://github.com/stereolabs/zed-ros2-interfaces/blob/master/srv/SaveAreaMemory.srv)
+- [GetCorrectedPoses.srv](https://github.com/stereolabs/zed-ros2-interfaces/blob/master/srv/GetCorrectedPoses.srv)
 
 You can get more information by reading the [Stereolabs online documentation](https://www.stereolabs.com/docs/ros2/zed-node/#services)
 

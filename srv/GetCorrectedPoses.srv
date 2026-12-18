@@ -1,0 +1,19 @@
+# Returns the poses of the camera at past timestamps, as the map places them now:
+# corrected by the refinements and loop closures of the positional tracking applied
+# since. Use it to move data captured earlier (point clouds, detections, keyframes)
+# onto the refined map.
+# Requires the GEN_3 positional tracking mode (ZED SDK 5.7 or newer).
+
+# The timestamps of the requested poses, such as the `header.stamp` of data published
+# earlier by the node. A timestamp is resolved when it lies within the frames kept for
+# the current tracking session.
+builtin_interfaces/Time[] stamps
+---
+bool success   # true when at least one timestamp is resolved
+string message # informational, e.g. why some or all timestamps are not resolved
+
+# One pose per requested timestamp, in the same order, in the map frame, for the same
+# frame as the `~/pose` topic of the node. Identity when not resolved.
+geometry_msgs/PoseStamped[] poses
+# One value per requested timestamp: true when its pose is resolved
+bool[] valid
