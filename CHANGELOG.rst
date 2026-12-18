@@ -2,6 +2,11 @@
 Changelog for package zed_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Add the `GetCorrectedPoses` service: returns the poses at past timestamps, corrected by the refinements and loop closures of the GEN_3 positional tracking (ZED SDK 5.7)
+* Contributors: Walter Lucetti
+
 5.6.0 (2026-11-02)
 ------------------
 * Improve PosTrackStatus comments: document the values of the deprecated `status` field (`sl::POSITIONAL_TRACKING_STATE`)
