@@ -2,8 +2,8 @@
 Changelog for package zed_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+5.7.0 (2026-12-18)
+------------------
 * Add the `GetCorrectedPoses` service: returns the poses at past timestamps, corrected by the refinements and loop closures of the GEN_3 positional tracking (ZED SDK 5.7)
 * Contributors: Walter Lucetti
 
